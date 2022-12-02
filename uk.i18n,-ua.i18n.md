@@ -14,4 +14,4 @@ uk:
       subject: "Ваше магічне посилання ✨"
       magic_link: "Ось ваше магічне посилання: %{link}"
 ```
-Interesting observation: `ua` - country code, however some usually `uk` is used for `ukrainian` **language** code.
+Interesting observation: `ua` - country code, however some usually `uk` is used for `ukrainian` **language** code. Like `en` language for `us` country
