@@ -1,1 +1,1 @@
-Example PR of upgrading passwordless to 1.1 https://github.com/yshmarov/insta2blog.com/pull/116/files
+Example PR of upgrading passwordless to v1.0 https://github.com/yshmarov/insta2blog.com/pull/116/files
