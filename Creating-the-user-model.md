@@ -46,4 +46,4 @@ $ bin/rails db:migrate
 
 ## Naming convention
 
-Naming the model and the email field is up to you. Your user model may be called `Visitor` and the email field may be called `:email_address`. Passwordless will still work, as long as you point it to the correct field with `passwordless_with`.
+Naming the model and the email field is up to you. For example your user model may be called `Visitor` and the email field may be called `:email_address`. Passwordless will still work, as long as you point it to the correct field with `passwordless_with`.
