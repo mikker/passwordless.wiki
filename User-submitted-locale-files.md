@@ -1,4 +1,39 @@
 ```yaml
+# config/locales/passwordless/ru.yml
+---
+ru:
+  passwordless:
+    sessions:
+      new:
+        email:
+          label: "Email"
+          placeholder: "user@example.com"
+        submit: "Войти"
+      create:
+        email_sent: "Мы отправили вам email с секретным токеном"
+        not_found: "Мы не можем найти пользователя с таким email"
+        error: "Ошибка, попробуйте повторить запрос позже"
+      show:
+        token: "Токен"
+        confirm: "Подтвердить"
+      errors:
+        invalid_token: "Токен недействителен"
+        session_expired: "Пользовательская сессия закончилась, пожалуйста, войдите заново"
+        token_claimed: "По этой ссылке уже совершался вход, попробуйте запросить ещё раз"
+      destroy:
+        signed_out: "Вы вышли из системы"
+    mailer:
+      sign_in:
+        subject: "Ссылка для входа ✨"
+        body: |-
+          Чтобы войти используйте этот токен: %{token}
+
+          Также вы можете использовать эту ссылку для входа:
+          %{magic_link}
+```
+
+
+```yaml
 # config/locales/passwordless/uk.yml
 ---
 uk:
