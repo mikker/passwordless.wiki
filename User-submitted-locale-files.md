@@ -85,3 +85,39 @@ fr:
           %{magic_link}
 
 ```
+
+### Spanish - Español
+
+```yaml
+# config/locales/passwordless/es.yml
+---
+es:
+  passwordless:
+    sessions:
+      new:
+        email:
+          label: "Dirección de correo electrónico"
+          placeholder: "usuario@ejemplo.com"
+        submit: "Iniciar sesión"
+      create:
+        email_sent: "Te hemos enviado un correo electrónico con un token secreto"
+        not_found: "No pudimos encontrar un usuario con esa dirección de correo electrónico"
+        error: "Ha ocurrido un error"
+      show:
+        token: "Token"
+        confirm: "Confirmar"
+      errors:
+        invalid_token: "El token no es válido"
+        session_expired: "Tu sesión ha expirado, por favor inicia sesión de nuevo."
+        token_claimed: "Este enlace ya ha sido utilizado, intenta solicitar el enlace nuevamente"
+      destroy:
+        signed_out: "Sesión cerrada exitosamente"
+    mailer:
+      sign_in:
+        subject: "Iniciando sesión ✨"
+        body: |-
+          Usa este token para completar tu inicio de sesión: %{token}
+
+          Alternativamente, puedes usar este enlace para iniciar sesión directamente:
+          %{magic_link}
+```
